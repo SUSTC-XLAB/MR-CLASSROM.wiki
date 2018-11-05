@@ -3,7 +3,7 @@
 
 ## 一、简介 
 
-![VR](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/mr.jpg)
+![AR技术](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/mr.jpg)
 
     比VR更丰富，比AR视角大“混合现实”，与VR、AR同属于现实增强技术，是由“智能硬件之父”多伦多大学教授Steve Mann提出的介导现实。它与之前的VR、AR相比，新在哪里呢？可以说，MR是站在前两者肩膀上发展出来的混合技术形式，相当取巧，是一种既继承了两者的优点，同时也摒除了两者大部分缺点的新兴技术。
 ![AR技术](MR-CLASSROM/image/AR.jpg)
