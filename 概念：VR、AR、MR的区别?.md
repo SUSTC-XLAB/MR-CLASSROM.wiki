@@ -44,3 +44,9 @@
 因此，较之VR和AR，MR的概念范围更大，不仅要身兼AR和VR，还需要在协调的基础上，开创新的技术，钻研新的算法。以这些概念为核心的智能眼镜的出现将使人们对计算机的认识产生观念上的变化。这是一个哲理，也是人类史上计算机发展的一个潮流。
 
 ![9](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/9.png)
+***
+参考文献：
+[1] [技术科普](http://www.sohu.com/a/43556608_220528)
+[2] [关于*R的那些概念科普](http://www.arinchina.com/article-5776-1.html)
+[3] [关于智能眼镜，你不知道的那些冷知识和新概念](https://36kr.com/p/5042081.html)
+[4] [神奇的虚实世界](http://www.duouoo.com/gamenews/658-1244/1244574.htm)
