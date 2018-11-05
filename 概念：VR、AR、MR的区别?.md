@@ -11,4 +11,21 @@
 
 **VR、AR、MR的区别：**
 * VR/AR — 虚拟现实和增强现实的关系
-让我们先从一个点R0开始聊，这个点叫做原生感知现实。这是正常人类的视觉系统能看到并理解的世界。简单点来说，这就是一对叫“人眼”的相机拍到的一组照片，就是裸眼画面。![2](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/2.PNG)
+    让我们先从一个点R0开始聊，这个点叫做原生感知现实。这是正常人类的视觉系统能看到并理解的世界。简单点来说，这就是一对叫“人眼”的相机拍到的一组照片，就是裸眼画面。
+![2](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/2.PNG)
+    以此为原点，向右延伸，我们就有了一根数轴。数轴上的标度代表了我们往裸眼画面上投放数字信息的多少（Amount of Augmentation）。投放后呈现在我们眼中的画面就是增强现实。
+![3](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/3.png)
+    当数轴上的标度不断增加，我们会离R0越来越远。最终，我们会得到一个极端情形，即虚拟现实。在这个离R0无穷远的点上，我们的裸眼画面完全被数字内容覆盖。现实中的事物，也和我们的双眼毫不相关。因此，VR是AR轴上的一个点，是AR的一个极端情形。我们说VR是AR的一个真子集。如下图。
+![4](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/4.png)
+
+* MR — 数字化的视觉感知
+    让我们再回到R0，并开始另一个维度的延伸。之前说R0是裸眼画面，不同的人甚至是不同的物种，各自的裸眼画面是不一样的。有的人高，有的人矮，老鹰看得远，驯鹿看得暗。因此，在对现实本身的感知能力上我们还有另一条线。这条数轴从R0往竖直方向延伸，标度代表视觉感知能力的大小。这条线和原先的AR轴相交构成一个平面，这个平面就是之前提到的叫MR Continuum的东西。
+![5](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/5.png)
+
+**MR技术的应用**
+    智能眼镜不但要让人们看到比裸眼更多或更少的现实画面，还要在这画面上任意叠加数字内容。因此，可以修改的眼前画面就包括了现实画面和要叠加的数字画面。在下图中，裸眼无法直视的烧焊场景在MR眼镜中变得清晰柔和，眼镜使得佩戴者在看清场景的同时通过数字内容的指导去完成正在进行的工作。
+![6](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/6.png)
+    脑洞如果开大点，基于可以被数字化的现实，我们可以试着去做一些很神奇的事情。像下图这种立体街头艺术可以做到眼镜中来。
+![7](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/7.png)
+    因此，较之VR和AR，MR的概念范围更大，不仅要身兼AR和VR，还需要在协调的基础上，开创新的技术，钻研新的算法。以这些概念为核心的智能眼镜的出现将使人们对计算机的认识产生观念上的变化。这是一个哲理，也是人类史上计算机发展的一个潮流。
+![9](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/9.png)
