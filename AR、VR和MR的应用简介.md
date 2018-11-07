@@ -42,7 +42,9 @@
 
 视频透视式增强现实（AR）系统采用的基于视频合成 技术的穿透式 HMD（Video See- through HMD）。 
 
-（3）光学透视式 头盔式显示器 （Head- mounted displays，简称 HMD）被 广泛应用于增强现实（AR）系统中，用以增强用户的视觉 沉浸感。根据具体实现原理又可以划分为两大类，分别是 基于光学原理的穿透式 HMD（Optical See- through HMD）和 基于视频合成技术的穿透式 HMD （Video See- through HMD）。 
+（3）光学透视式 
+
+头盔式显示器 （Head- mounted displays，简称 HMD）被 广泛应用于增强现实（AR）系统中，用以增强用户的视觉 沉浸感。根据具体实现原理又可以划分为两大类，分别是 基于光学原理的穿透式 HMD（Optical See- through HMD）和 基于视频合成技术的穿透式 HMD （Video See- through HMD）。 
 
 光学透视式增强现实（AR）系统具有简单、分辨率高、没有视觉偏差等优点，但它同时也存在着定位精度要求高、延迟匹配难、视野相对较窄和价格高等问题。 
 
@@ -100,4 +102,12 @@
 （3）实时运行。
 
  混合现实（MR）技术结合了虚拟现实（VR）技术与增强现实（AR）技术的优势，能够更好地将增强现实（AR）技术体现出来。
+
+***
+参考文献：
+
+[1].John Dix，PTC 官方. 洞见—— —当IoT遇上增强现实，PTC ThingWorx 平台执行副总裁 Michael Campbell 专访[R].
+2018-01-09. 
+
+[2] Cat McClintock，PTC 官方.洞见—— —利用 AR 重塑产品设计的三种方式[R].2018-01-17. 
 
