@@ -14,7 +14,7 @@
 
 （3）在三维空间中增添定位虚拟物体。 
 
-![AR](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/AR.jpg)
+![](https://github.com/SUSTC-XLAB/MR-CLASSROM/blob/master/image/timg.jpg)
 
 ### 2、使增强现实（AR）系统正常工作所需的组件：
 
